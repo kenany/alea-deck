@@ -4,7 +4,6 @@
   "files": {
     "ignoreUnknown": true,
     "includes": [
-      "**",
       "!!**/node_modules",
       "!!**/.git",
       "!!**/dist",
