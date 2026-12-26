@@ -9,7 +9,7 @@ importers:
   .:
     dependencies:
       '@thi.ng/checks':
-        specifier: ^3.11.1
+        specifier: ^3.11.3
         version: 3.11.3
       alea-random:
         specifier: ^6.0.4
